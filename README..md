@@ -20,7 +20,7 @@ A console-based Library Management System built in Java, developed to demonstrat
 - Paradigm: Object-Oriented Programming (POO)
 - Data Storage: File I/O (text files)
 
-## 📋 Menu Options
+## Menu Options
 
 ```
 -------- Library Management System --------
@@ -45,17 +45,10 @@ A console-based Library Management System built in Java, developed to demonstrat
 - Exception Handling : Try/catch blocks in `FileManager` for safe file I/O 
 
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - JavaFX graphical user interface (GUI)
 - Search by author or ISBN
 - Borrow deadline and late return tracking
 - Database integration (MySQL or SQLite)
 
-
-## 👨‍💻 Author
-
-Mehiriz Najoua 
-First Year Student in l'ENSIAS
-Filière SSE  
-[GitHub](https://github.com/mehiriznajoua)
